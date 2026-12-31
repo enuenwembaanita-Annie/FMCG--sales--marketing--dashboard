@@ -22,28 +22,25 @@ An interactive Power BI dashboard analysing sales,marketing and profitability pe
 - Marketing Spend: $1.56M
 
 ## Key Findings
-- Instant Coffee leads all products in revenue
-- Beverages is the top category at $3.7M
-- Europe is the highest revenue region at $4.81M
-- USA is the top country at $1.73M
-- December is consistently the strongest month
-- No Promotion strategy generates the highest 
-  revenue at $5.63M
-- Oliver Kent leads the team in revenue and profit
-- Oceania sales reps record the lowest profit 
-  margin at 19.16%
+- Beverages is the biggest product group, bringing in $3.7M and December is the busiest month in all three years.
+
+- Europe is the best market. It sells the most ($4.81M) and keeps the most profit about $23.60 from every $100 sold.
+
+  Sales with no promotion earn the most ($5.6M),Festival Campaign gives the weakest return for the money spent on it.
+
+  Oliver Kent is the top sales person, with the most sales and the most profit.
+
+- Business customers (B2B) bring in about three quarters of sales
 
 ## Recommendations
-- Increase Beverage and Instant Coffee inventory 
-  ahead of Q4 to capitalize on December peak
-- Replicate HomeNest's approach across 
-  underperforming brands
-- Prioritize investment in European markets
-- Investigate low 19.16% profit margin in Oceania
-- Reduce spend on low-efficiency promotions like 
-  Introductory Offer
-- Share Oliver Kent's sales strategy across 
-  the wider team as a performance benchmark
+- Stock up before December,Have enough Beverages and Instant Coffee Gold ready so we don't run out in our busiest month.
+
+- Put more effort in Europe and find out why profit is lower in oceania
+
+- Spend less promotions like Festival Campaign,Flash Discount and Introductory Offer. Focus on Wholesale instead, which brings in the most profit.
+
+- Learn from Oliver Kent, Share his market strategy with the rest of the team 
+
 
 ## Tools Used
 - Power BI Desktop
